@@ -1,0 +1,34 @@
+{
+  "name": "content-plan-builder",
+  "version": "1.0.0",
+  "description": "MCP server for generating Asana project plans from arbitrary content (text, PDF, DOCX, transcripts)",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "asana",
+    "project-planning",
+    "ai",
+    "claude"
+  ],
+  "author": "Sean McDonnell",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "mammoth": "^1.6.0",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pdf-parse": "^1.1.4",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  }
+}
